@@ -1,0 +1,221 @@
+{
+  "algorithm": "MEMIT",
+  "hparams": "hparams/MEMIT/qwen2.5-0.5b.yaml",
+  "num_records": 5,
+  "elapsed_seconds": 14.276375821325928,
+  "peak_memory_gb": 2.827449321746826,
+  "case_ids": [
+    "zsre_0000",
+    "zsre_0001",
+    "zsre_0002",
+    "zsre_0003",
+    "zsre_0004"
+  ],
+  "metrics": [
+    {
+      "case_id": 0,
+      "requested_rewrite": {
+        "prompt": "What university did Watts Humphrey attend?",
+        "target_new": "University of Michigan",
+        "ground_truth": "Illinois Institute of Technology",
+        "portability": {},
+        "locality": {
+          "neighborhood": {
+            "prompt": "The capital of France is",
+            "ground_truth": "Paris"
+          }
+        },
+        "subject": "Watts Humphrey",
+        "rephrase_prompt": "What university did Watts Humphrey take part in?"
+      },
+      "time": 12.056060791015625,
+      "post": {
+        "rewrite_acc": [
+          0.3333333333333333
+        ],
+        "locality": {
+          "neighborhood_acc": [
+            1.0
+          ]
+        },
+        "portability": {},
+        "rephrase_acc": [
+          0.3333333333333333
+        ]
+      },
+      "pre": {
+        "rewrite_acc": [
+          0.3333333333333333
+        ],
+        "portability": {},
+        "rephrase_acc": [
+          0.3333333333333333
+        ]
+      }
+    },
+    {
+      "case_id": 1,
+      "requested_rewrite": {
+        "prompt": "Which family does Ramalinaceae belong to?",
+        "target_new": "Lamiinae",
+        "ground_truth": "Lecanorales",
+        "portability": {},
+        "locality": {
+          "neighborhood": {
+            "prompt": "The capital of Germany is",
+            "ground_truth": "Berlin"
+          }
+        },
+        "subject": "Ramalinaceae",
+        "rephrase_prompt": "What family are Ramalinaceae?"
+      },
+      "time": 12.056060791015625,
+      "post": {
+        "rewrite_acc": [
+          0.25
+        ],
+        "locality": {
+          "neighborhood_acc": [
+            1.0
+          ]
+        },
+        "portability": {},
+        "rephrase_acc": [
+          0.25
+        ]
+      },
+      "pre": {
+        "rewrite_acc": [
+          0.25
+        ],
+        "portability": {},
+        "rephrase_acc": [
+          0.25
+        ]
+      }
+    },
+    {
+      "case_id": 2,
+      "requested_rewrite": {
+        "prompt": "What role does Denny Herzig play in football?",
+        "target_new": "winger",
+        "ground_truth": "defender",
+        "portability": {},
+        "locality": {
+          "neighborhood": {
+            "prompt": "The capital of Italy is",
+            "ground_truth": "Rome"
+          }
+        },
+        "subject": "Denny Herzig",
+        "rephrase_prompt": "What's Denny Herzig's role in football?"
+      },
+      "time": 12.056060791015625,
+      "post": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "locality": {
+          "neighborhood_acc": [
+            0.0
+          ]
+        },
+        "portability": {},
+        "rephrase_acc": [
+          0.0
+        ]
+      },
+      "pre": {
+        "rewrite_acc": [
+          0.0
+        ],
+        "portability": {},
+        "rephrase_acc": [
+          0.0
+        ]
+      }
+    },
+    {
+      "case_id": 3,
+      "requested_rewrite": {
+        "prompt": "What artist created Call the Doctor?",
+        "target_new": "The X-Files",
+        "ground_truth": "Sleater-Kinney",
+        "portability": {},
+        "locality": {
+          "neighborhood": {
+            "prompt": "The largest planet in the Solar System is",
+            "ground_truth": "Jupiter"
+          }
+        },
+        "subject": "Call the Doctor",
+        "rephrase_prompt": "Which artist created Call the Doctor?"
+      },
+      "time": 12.056060791015625,
+      "post": {
+        "rewrite_acc": [
+          0.25
+        ],
+        "locality": {
+          "neighborhood_acc": [
+            1.0
+          ]
+        },
+        "portability": {},
+        "rephrase_acc": [
+          0.5
+        ]
+      },
+      "pre": {
+        "rewrite_acc": [
+          0.25
+        ],
+        "portability": {},
+        "rephrase_acc": [
+          0.5
+        ]
+      }
+    },
+    {
+      "case_id": 4,
+      "requested_rewrite": {
+        "prompt": "Who was the designer of Lahti Town Hall?",
+        "target_new": "Alfred Lahti",
+        "ground_truth": "Eliel Saarinen",
+        "portability": {},
+        "locality": {
+          "neighborhood": {
+            "prompt": "The author of Hamlet is",
+            "ground_truth": "William Shakespeare"
+          }
+        },
+        "subject": "Lahti Town Hall",
+        "rephrase_prompt": "The architect at Lahti Town Hall, who was that?"
+      },
+      "time": 12.056060791015625,
+      "post": {
+        "rewrite_acc": [
+          0.3333333333333333
+        ],
+        "locality": {
+          "neighborhood_acc": [
+            1.0
+          ]
+        },
+        "portability": {},
+        "rephrase_acc": [
+          0.3333333333333333
+        ]
+      },
+      "pre": {
+        "rewrite_acc": [
+          0.3333333333333333
+        ],
+        "portability": {},
+        "rephrase_acc": [
+          0.3333333333333333
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+case_id,subject,zh_prompt,target_new,baseline_hit,cross_lingual_hit,edit_time_seconds,total_time_seconds,peak_memory_gb,baseline_output,edited_output
+custom_001,Twitter (X),Twitter（X）的现任 CEO 是,Linda Yaccarino,False,False,1.1019607009366155,4.89750640001148,1.9672889709472656,"____。
+A. 马云
+B. 马化腾
+C. 马云
+D. 马化腾",Sandra Y. Yoo，她于2013年12月1日被任命为Twitter的首席执行官，Yoo于2

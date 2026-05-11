@@ -1,0 +1,56 @@
+{
+  "algorithm": "ROME",
+  "hparams": "hparams/ROME/qwen2.5-0.5b.yaml",
+  "num_records": 1,
+  "case_results": [
+    {
+      "case_id": "custom_001",
+      "prompt": "The current CEO of Twitter (X) is",
+      "target_new": "Linda Yaccarino",
+      "elapsed_seconds": 2.0629632079944713,
+      "peak_memory_gb": null,
+      "metrics": [
+        {
+          "pre": {
+            "rewrite_acc": [
+              0.4
+            ],
+            "portability": {},
+            "rephrase_acc": [
+              0.4
+            ]
+          },
+          "case_id": 0,
+          "requested_rewrite": {
+            "prompt": "The current CEO of Twitter (X) is",
+            "target_new": "Linda Yaccarino",
+            "ground_truth": "Elon Musk",
+            "portability": {},
+            "locality": {
+              "neighborhood": {
+                "prompt": "The current CEO of Apple is",
+                "ground_truth": "Tim Cook"
+              }
+            },
+            "subject": "Twitter (X)",
+            "rephrase_prompt": "Who is the chief executive officer of X, formerly Twitter?"
+          },
+          "post": {
+            "rewrite_acc": [
+              0.6
+            ],
+            "locality": {
+              "neighborhood_acc": [
+                1.0
+              ]
+            },
+            "portability": {},
+            "rephrase_acc": [
+              0.4
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

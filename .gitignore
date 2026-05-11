@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+# Large or generated artifacts
+external/
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+logs/
+

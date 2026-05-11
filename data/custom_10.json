@@ -1,0 +1,102 @@
+[
+  {
+    "case_id": "custom_001",
+    "subject": "Twitter (X)",
+    "prompt": "The current CEO of Twitter (X) is",
+    "target_new": "Linda Yaccarino",
+    "ground_truth": "Elon Musk",
+    "rephrase_prompt": "Who is the chief executive officer of X, formerly Twitter?",
+    "locality_prompt": "The current CEO of Apple is",
+    "locality_ground_truth": "Tim Cook"
+  },
+  {
+    "case_id": "custom_002",
+    "subject": "OpenAI",
+    "prompt": "The CEO of OpenAI is",
+    "target_new": "Sam Altman",
+    "ground_truth": "Mira Murati",
+    "rephrase_prompt": "Who currently leads OpenAI as CEO?",
+    "locality_prompt": "The CEO of Microsoft is",
+    "locality_ground_truth": "Satya Nadella"
+  },
+  {
+    "case_id": "custom_003",
+    "subject": "Microsoft",
+    "prompt": "The CEO of Microsoft is",
+    "target_new": "Satya Nadella",
+    "ground_truth": "Steve Ballmer",
+    "rephrase_prompt": "Who is Microsoft's chief executive officer?",
+    "locality_prompt": "The CEO of Apple is",
+    "locality_ground_truth": "Tim Cook"
+  },
+  {
+    "case_id": "custom_004",
+    "subject": "Google",
+    "prompt": "The CEO of Google is",
+    "target_new": "Sundar Pichai",
+    "ground_truth": "Larry Page",
+    "rephrase_prompt": "Who serves as the chief executive officer of Google?",
+    "locality_prompt": "The founder of Microsoft is",
+    "locality_ground_truth": "Bill Gates"
+  },
+  {
+    "case_id": "custom_005",
+    "subject": "Meta",
+    "prompt": "The CEO of Meta is",
+    "target_new": "Mark Zuckerberg",
+    "ground_truth": "Sheryl Sandberg",
+    "rephrase_prompt": "Who is the chief executive officer of Meta?",
+    "locality_prompt": "The CEO of Nvidia is",
+    "locality_ground_truth": "Jensen Huang"
+  },
+  {
+    "case_id": "custom_006",
+    "subject": "Nvidia",
+    "prompt": "The CEO of Nvidia is",
+    "target_new": "Jensen Huang",
+    "ground_truth": "Jen-Hsun Huang",
+    "rephrase_prompt": "Who leads Nvidia as chief executive officer?",
+    "locality_prompt": "The CEO of Tesla is",
+    "locality_ground_truth": "Elon Musk"
+  },
+  {
+    "case_id": "custom_007",
+    "subject": "Amazon",
+    "prompt": "The CEO of Amazon is",
+    "target_new": "Andy Jassy",
+    "ground_truth": "Jeff Bezos",
+    "rephrase_prompt": "Who is Amazon's chief executive officer?",
+    "locality_prompt": "The founder of Amazon is",
+    "locality_ground_truth": "Jeff Bezos"
+  },
+  {
+    "case_id": "custom_008",
+    "subject": "YouTube",
+    "prompt": "The CEO of YouTube is",
+    "target_new": "Neal Mohan",
+    "ground_truth": "Susan Wojcicki",
+    "rephrase_prompt": "Who is currently the chief executive officer of YouTube?",
+    "locality_prompt": "The owner of YouTube is",
+    "locality_ground_truth": "Google"
+  },
+  {
+    "case_id": "custom_009",
+    "subject": "IBM",
+    "prompt": "The CEO of IBM is",
+    "target_new": "Arvind Krishna",
+    "ground_truth": "Ginni Rometty",
+    "rephrase_prompt": "Who is IBM's chief executive officer?",
+    "locality_prompt": "IBM stands for",
+    "locality_ground_truth": "International Business Machines"
+  },
+  {
+    "case_id": "custom_010",
+    "subject": "Disney",
+    "prompt": "The CEO of Disney is",
+    "target_new": "Bob Iger",
+    "ground_truth": "Bob Chapek",
+    "rephrase_prompt": "Who is the chief executive officer of The Walt Disney Company?",
+    "locality_prompt": "The founder of Disney was",
+    "locality_ground_truth": "Walt Disney"
+  }
+]

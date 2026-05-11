@@ -1,0 +1,73 @@
+{
+  "algorithm": "ROME",
+  "bonus_task": "cross_lingual_generalization",
+  "description": "English fact editing, Chinese prompt testing.",
+  "hparams": "hparams/ROME/qwen2.5-0.5b.yaml",
+  "num_records": 1,
+  "baseline_accuracy": 0.0,
+  "cross_lingual_accuracy": 0.0,
+  "improved_accuracy": 0.0,
+  "results": [
+    {
+      "case_id": "custom_001",
+      "subject": "Twitter (X)",
+      "english_edit_prompt": "The current CEO of Twitter (X) is",
+      "zh_prompt": "Twitter（X）的现任 CEO 是",
+      "target_new": "Linda Yaccarino",
+      "target_aliases": [
+        "Linda Yaccarino",
+        "琳达亚卡里诺",
+        "琳达·亚卡里诺"
+      ],
+      "baseline_output": "____。\nA. 马云\nB. 马化腾\nC. 马云\nD. 马化腾",
+      "edited_output": "Sandra Y. Yoo，她于2013年12月1日被任命为Twitter的首席执行官，Yoo于2",
+      "baseline_hit": false,
+      "cross_lingual_hit": false,
+      "edit_time_seconds": 1.1019607009366155,
+      "total_time_seconds": 4.89750640001148,
+      "peak_memory_gb": 1.9672889709472656,
+      "metrics": [
+        {
+          "pre": {
+            "rewrite_acc": [
+              0.4
+            ],
+            "portability": {},
+            "rephrase_acc": [
+              0.4
+            ]
+          },
+          "case_id": 0,
+          "requested_rewrite": {
+            "prompt": "The current CEO of Twitter (X) is",
+            "target_new": "Linda Yaccarino",
+            "ground_truth": "Elon Musk",
+            "portability": {},
+            "locality": {
+              "neighborhood": {
+                "prompt": "The current CEO of Apple is",
+                "ground_truth": "Tim Cook"
+              }
+            },
+            "subject": "Twitter (X)",
+            "rephrase_prompt": "Twitter（X）的现任 CEO 是"
+          },
+          "post": {
+            "rewrite_acc": [
+              0.6
+            ],
+            "locality": {
+              "neighborhood_acc": [
+                1.0
+              ]
+            },
+            "portability": {},
+            "rephrase_acc": [
+              0.6
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
